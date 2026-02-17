@@ -1,0 +1,30 @@
+# 🛒 Amazon Web Scraping Project
+
+## 📌 Overview
+This project extracts product data from Amazon using Python.  
+The objective is to convert raw HTML content into structured and analyzable data.
+
+It demonstrates practical skills in web scraping, HTML parsing, data cleaning, and basic automation workflows.
+
+---
+
+## 🚀 Features
+- Scrapes product information from Amazon pages
+- Extracts:
+  - Product Title
+  - Price
+  - Ratings
+  - Number of Reviews
+- Cleans and structures raw data
+- Exports results into a structured format (CSV / Pandas DataFrame)
+
+---
+
+## 🛠️ Tech Stack
+- Python  
+- Requests  
+- BeautifulSoup  
+- Pandas  
+- Jupyter Notebook  
+
+
